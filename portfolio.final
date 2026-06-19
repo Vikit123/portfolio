@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikit Halagali | Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+#home{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+#home span{
+color:#38bdf8;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 24px;
+background:#38bdf8;
+border:none;
+border-radius:6px;
+cursor:pointer;
+color:black;
+text-decoration:none;
+}
+
+section{
+padding:70px 60px;
+text-align:center;
+}
+
+.section-title{
+font-size:30px;
+margin-bottom:20px;
+color:#38bdf8;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skill{
+background:#1e293b;
+padding:10px 18px;
+margin:8px;
+border-radius:6px;
+}
+
+.project-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+margin:20px auto;
+max-width:500px;
+}
+
+.edu-card{
+background:#1e293b;
+padding:15px;
+margin:10px auto;
+border-radius:8px;
+max-width:300px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Vikit Halagali</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home">
+<h1>Hello, I'm <span>Vikit Halagali</span></h1>
+<p>Aspiring Data analyst and AI engineer</p>
+
+<a href="https://github.com/vikit123" target="_blank" class="btn">
+Visit My GitHub
+</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+
+<p style="max-width:750px;margin:auto">
+
+Aspiring Data Analyst and AI Engineer with a strong foundation in Python, SQL, Machine Learning, Data Analytics, Power BI, and Data Visualization. Skilled in collecting, cleaning, analyzing, and interpreting data to support data-driven decision-making and business growth. Possess strong analytical, problem-solving, and critical-thinking abilities with a keen attention to detail. Knowledgeable in developing machine learning models, statistical analysis, and database management. A quick learner with excellent communication and teamwork skills, passionate about Artificial Intelligence and emerging technologies. Eager to apply technical knowledge to real-world challenges, contribute to innovative projects, and continuously enhance professional and technical expertise in a dynamic organization.
+
+
+</p>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+<div class="skill">Python</div>
+<div class="skill">C Programming</div>
+<div class="skill">HTML</div>
+<div class="skill">SQL</div>
+<div class="skill">MongoDB</div>
+<div class="skill">Power BI</div>
+<div class="skill">Excel</div>
+<div class="skill">Pandas</div>
+<div class="skill">NumPy</div>
+<div class="skill">Google Cloud</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+<div class="skill">DBMS</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+
+<div class="project-card">
+<h3>AI Desktop Assistant</h3>
+<p>
+Developed a desktop-based AI assistant capable of real-time human-like conversations using NLP.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Medical Cloud Security System</h3>
+<p>
+Privacy-focused dynamic searchable symmetric encryption for secure medical cloud environments.
+</p>
+</div>
+<div class="project-card">
+<h3>Covid-19 data analysis</h3>
+<p>
+analising covid-19 data analyse and find death rate, total cases,countries case rate.
+</p>
+</div>
+
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+
+<div class="edu-card">
+<h3>Bachelor of Engineering</h3>
+<p>CGPA : 8</p>
+</div>
+
+<div class="edu-card">
+<h3>PUC</h3>
+<p>80%</p>
+</div>
+
+<div class="edu-card">
+<h3>SSLC</h3>
+<p>83%</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+
+<p>📞 9148750675</p>
+<p>📧 vikithalagali89@gmail.com</p>
+<p>🔗 linkedin.com/in/vikit-halagali</p>
+<p>💻 github.com/vikit123</p>
+
+</section>
+
+<footer>
+<p>© 2026 Vikit Halagali | Portfolio</p>
+</footer>
+
+</body>
+</html>
